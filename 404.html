@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <!--
+            GitHub Pages serves this page for any address on gkamer8.github.io that
+            has no file behind it. The site has moved to https://g0rdon.com, so this
+            forwards the visitor to the same path there, for example
+            gkamer8.github.io/Thesis.pdf -> g0rdon.com/Thesis.pdf.
+        -->
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Gordon Kamer</title>
+        <link rel="icon" href="https://g0rdon.com/favicon.ico">
+        <script>
+            // Build the URL by concatenation, not new URL(path, base): a path such as
+            // "//example.com" would resolve to a different host and become an open redirect.
+            location.replace("https://g0rdon.com" + location.pathname + location.search + location.hash);
+        </script>
+        <style>
+            body {
+                font-size: 16pt;
+                font-family: 'Times New Roman', Times, serif;
+                margin: 2rem 20px;
+            }
+        </style>
+    </head>
+    <body>
+        This site has moved to <a href="https://g0rdon.com/">g0rdon.com</a>.
+        <noscript>To open this page there, replace gkamer8.github.io with g0rdon.com in the address bar.</noscript>
+    </body>
+</html>
